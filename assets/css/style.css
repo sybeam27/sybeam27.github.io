@@ -154,3 +154,14 @@ li { margin-bottom: 8px; }
 
 .record-aside .university-signature img { width: 88px; height: 40px; object-fit: contain; }
 .university-signature-crop { display: block; width: 88px; height: auto; overflow: hidden; }
+
+/* Featured research and dated updates on the home page. */
+.research-summary { color: var(--ink); }
+.all-publications { margin-top: 20px; }
+.dated-news li { grid-template-columns: 90px minmax(0, 1fr); gap: 16px; }
+.dated-news time { color: var(--muted); white-space: nowrap; }
+#selected-research .publication-thumbnail { cursor: pointer; }
+.publication-row[id] { scroll-margin-top: 24px; }
+@media (max-width: 560px) {
+  .dated-news li { grid-template-columns: 76px minmax(0, 1fr); gap: 12px; }
+}
